@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{98E4FD1F-A673-3FA1-BA08-D742A41E52E2}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>qr</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\codes\cpp_proj\neural_network\build\_deps\eigen-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\codes\cpp_proj\neural_network\build\_deps\eigen-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\codes\cpp_proj\neural_network\build\_deps\eigen-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\codes\cpp_proj\neural_network\build\_deps\eigen-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\test\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/codes/cpp_proj/neural_network/build/_deps/eigen-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/codes/cpp_proj/neural_network -BD:/codes/cpp_proj/neural_network/build --check-stamp-file D:/codes/cpp_proj/neural_network/build/_deps/eigen-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\MacroAddFileDependencies.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\EigenSmokeTestList.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindBLAS.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindCHOLMOD.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindHWLOC.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindKLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindLAPACK.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindPASTIX.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSPQR.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSuperLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/codes/cpp_proj/neural_network/build/_deps/eigen-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/codes/cpp_proj/neural_network -BD:/codes/cpp_proj/neural_network/build --check-stamp-file D:/codes/cpp_proj/neural_network/build/_deps/eigen-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\MacroAddFileDependencies.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\EigenSmokeTestList.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindBLAS.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindCHOLMOD.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindHWLOC.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindKLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindLAPACK.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindPASTIX.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSPQR.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSuperLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/codes/cpp_proj/neural_network/build/_deps/eigen-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/codes/cpp_proj/neural_network -BD:/codes/cpp_proj/neural_network/build --check-stamp-file D:/codes/cpp_proj/neural_network/build/_deps/eigen-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\MacroAddFileDependencies.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\EigenSmokeTestList.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindBLAS.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindCHOLMOD.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindHWLOC.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindKLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindLAPACK.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindPASTIX.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSPQR.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSuperLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/codes/cpp_proj/neural_network/build/_deps/eigen-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/codes/cpp_proj/neural_network -BD:/codes/cpp_proj/neural_network/build --check-stamp-file D:/codes/cpp_proj/neural_network/build/_deps/eigen-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\MacroAddFileDependencies.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\EigenSmokeTestList.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindBLAS.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindCHOLMOD.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindHWLOC.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindKLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindLAPACK.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindPASTIX.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSPQR.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindSuperLU.cmake;D:\codes\cpp_proj\neural_network\build\_deps\eigen-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\ZERO_CHECK.vcxproj">
+      <Project>{2A205F18-8F1F-3BDD-91DA-912A4A48A26A}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_1.vcxproj">
+      <Project>{338017B7-C952-3E53-BEDF-46C1557D5743}</Project>
+      <Name>qr_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_10.vcxproj">
+      <Project>{1D11DF02-BD3B-3A2B-9EA6-C832C26C5120}</Project>
+      <Name>qr_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_11.vcxproj">
+      <Project>{EA99557F-353D-3DB5-8CFB-15FDE352EC4B}</Project>
+      <Name>qr_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_12.vcxproj">
+      <Project>{53EF73D7-1150-3BEF-8394-AD7F394AC32D}</Project>
+      <Name>qr_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_2.vcxproj">
+      <Project>{83118E8A-A091-3CC5-9E65-89BEC7666154}</Project>
+      <Name>qr_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_3.vcxproj">
+      <Project>{2EBCC326-572B-3147-93F4-F0DE74758D2C}</Project>
+      <Name>qr_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_4.vcxproj">
+      <Project>{A3277110-EB43-36C2-9E3D-86A63CAAB61E}</Project>
+      <Name>qr_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_5.vcxproj">
+      <Project>{49547C91-DA50-3374-9E8C-A6BA30D61697}</Project>
+      <Name>qr_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_6.vcxproj">
+      <Project>{E6BACF17-FF00-3572-8783-00D6C217C7CC}</Project>
+      <Name>qr_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_7.vcxproj">
+      <Project>{A1683110-BBAA-3864-81D1-9DE251659868}</Project>
+      <Name>qr_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_8.vcxproj">
+      <Project>{F5189600-8EF7-3E4B-91FD-55BE1672B693}</Project>
+      <Name>qr_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\codes\cpp_proj\neural_network\build\_deps\eigen-build\test\qr_9.vcxproj">
+      <Project>{309D0B08-A71F-33E3-8826-640DF080D949}</Project>
+      <Name>qr_9</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

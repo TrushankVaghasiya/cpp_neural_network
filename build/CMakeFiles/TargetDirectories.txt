@@ -1,0 +1,3 @@
+D:/codes/cpp_proj/neural_network/build/CMakeFiles/main.dir
+D:/codes/cpp_proj/neural_network/build/CMakeFiles/ALL_BUILD.dir
+D:/codes/cpp_proj/neural_network/build/CMakeFiles/ZERO_CHECK.dir
