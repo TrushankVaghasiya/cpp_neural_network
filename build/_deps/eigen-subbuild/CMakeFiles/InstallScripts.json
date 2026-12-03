@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"D:/codes/cpp_proj/neural_network/build/_deps/eigen-subbuild/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

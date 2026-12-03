@@ -1,1 +1,2 @@
-/build
+/build/
+/src/rng/rng_image.cpp
