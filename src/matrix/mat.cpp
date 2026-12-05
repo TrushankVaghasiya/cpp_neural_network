@@ -1,5 +1,6 @@
 #include "./mat.hpp"
 #include <iostream>
+#include <cstring>
 
 
 void matrix_fun(mat a , float f(void)){
@@ -9,9 +10,10 @@ void matrix_fun(mat a , float f(void)){
 }
 
 void matrix_mul(mat c , mat a , mat b){
+    memset(c.data , 0.0f , c.rows*c.cols*sizeof(*c.data));
     for(size_t i=0 ; i<c.rows ; ++i){
-        for(size_t j=0 ; j<c.cols ; ++j){
-            for(size_t k=0 ; k<a.cols ; ++k){
+        for(size_t k=0 ; k<a.cols ; ++k){
+            for(size_t j=0 ; j<c.cols ; ++j){
                 c.data[i*c.cols + j] += a.data[i*a.cols + k]*b.data[k*b.cols + j];
             }
         }
@@ -23,9 +25,8 @@ void matrix_mul(mat c , mat a , mat b){
 void display(mat a){
     for(size_t i=0 ; i<a.rows ; ++i){
         for(size_t j=0 ; j<a.cols ; ++j){
-            std::cout << a.data[a.cols*i + j] << " ";
+            printf(" %6.2f" , a.data[i*a.cols + j]);
         }
-        std::cout << std::endl;
+        printf("\n");
     }
-    std::cout << std::endl;
 }

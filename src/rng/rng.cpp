@@ -1,4 +1,5 @@
 #include <cstdint>
+#include <cmath>
 
 // *Really* minimal PCG32 code / (c) 2014 M.E. O'Neill / pcg-random.org
 // Licensed under Apache License 2.0 (NO WARRANTY, etc. see website)
@@ -42,4 +43,24 @@ uint32_t rng_u(void){
 
 float rng_f(void){
     return pcg32_random_r(&pcg32_global) * uint32_max_inv ;
+}
+
+float rng_norm_n(size_t rounds){
+    float result = -0.5f*rounds;
+
+    for(size_t i=0 ; i<rounds ; ++i){
+        result+=rng_f();
+    }
+
+    return result*sqrt(12.0f/rounds);
+}
+
+float rng_norm(void){
+    float result = -6.0f;
+
+    for(size_t i=0 ; i<12 ; ++i){
+        result+=rng_f();
+    }
+
+    return result;
 }

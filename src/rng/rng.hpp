@@ -10,4 +10,7 @@ uint32_t rng_u(void);
 
 float rng_f(void);
 
+float rng_norm_n(size_t rounds);
+float rng_norm(void);
+
 #endif
